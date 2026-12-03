@@ -1,0 +1,7 @@
+*.o
+*.so
+*.so.*
+nvidia-smi
+test_nvml
+__pycache__/
+*.pyc
